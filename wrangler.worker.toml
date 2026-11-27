@@ -1,0 +1,29 @@
+name = "theprottoy-worker"
+main = "worker.js"
+compatibility_date = "2024-04-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Cloudflare D1 Database Binding for Prottoy Studio Worker
+# Primary Binding: "MEDIA_STORAGE"
+# Database Name: "theprottoy-news-media-storage-system"
+# Database ID: "6744da76-aeab-4602-a3ef-1f14003f4f0a"
+[[d1_databases]]
+binding = "MEDIA_STORAGE"
+database_name = "theprottoy-news-media-storage-system"
+database_id = "6744da76-aeab-4602-a3ef-1f14003f4f0a"
+
+# Cloudflare R2 Bucket Binding for Prottoy Studio News Media Storage
+# Binding: "MEDIA_BUCKET"
+# Bucket Name: "theprottoy-news-media-storage-system"
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "theprottoy-news-media-storage-system"
+
+# Public environment variables
+[vars]
+SITE_URL = "https://www.theprottoy.com"
+CANONICAL_DOMAIN = "https://www.theprottoy.com"
+PAGES_DOMAIN = "https://www.theprottoy.com"
+USER_PANEL_URL = "https://www.theprottoy.com"
+API_PUBLIC_URL = "https://www.theprottoy.com"
+

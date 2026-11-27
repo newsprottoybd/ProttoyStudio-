@@ -1,0 +1,272 @@
+/* ==========================================================================
+   Prottoy Studio Telegram Theme Authentication Styles (Login, Register & Approval)
+   ========================================================================== */
+:root {
+    --bg-dark: #0e1621;
+    --bg-surface: #17212b;
+    --bg-elevated: #242f3d;
+    --bg-input: #121c27;
+    --color-primary: #2b5278;
+    --color-primary-hover: #366492;
+    --color-accent: #2aacc8;
+    --color-danger: #e53935;
+    --color-warning: #ffa726;
+    --color-success: #4caf50;
+    --color-text-main: #ffffff;
+    --color-text-muted: #7f91a4;
+    --color-border: #1a2533;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.auth-page-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background-color: var(--bg-dark);
+}
+
+.auth-wrapper {
+    width: 100%;
+    max-width: 440px;
+    background: var(--bg-surface);
+    border-radius: 16px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+    border: 1px solid var(--color-border);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-header {
+    padding: 28px 24px 20px;
+    text-align: center;
+    background: linear-gradient(180deg, #1d2a37 0%, var(--bg-surface) 100%);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.auth-logo {
+    width: 56px;
+    height: 56px;
+    background: linear-gradient(135deg, #0088cc 0%, #2aacc8 100%);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 15px rgba(42, 172, 200, 0.35);
+}
+
+.auth-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+    letter-spacing: -0.2px;
+}
+
+.auth-subtitle {
+    font-size: 13px;
+    color: var(--color-text-muted);
+}
+
+.auth-tabs {
+    display: flex;
+    background: var(--bg-dark);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.auth-tab-btn {
+    flex: 1;
+    padding: 12px 16px;
+    background: transparent;
+    border: none;
+    color: var(--color-text-muted);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    border-bottom: 2px solid transparent;
+}
+
+.auth-tab-btn.active {
+    color: var(--color-accent);
+    border-bottom-color: var(--color-accent);
+    background: rgba(42, 172, 200, 0.05);
+}
+
+.auth-body {
+    padding: 24px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.input-with-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 14px;
+    color: var(--color-text-muted);
+    font-size: 14px;
+    pointer-events: none;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 14px 12px 38px;
+    background-color: var(--bg-input);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control:focus {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 2px rgba(42, 172, 200, 0.2);
+}
+
+.form-control::placeholder {
+    color: #4f5d6d;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 13px;
+    background-color: var(--color-primary);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background-color 0.2s, transform 0.1s;
+    margin-top: 18px;
+}
+
+.btn-submit:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.btn-submit:active {
+    transform: scale(0.98);
+}
+
+.btn-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.auth-alert {
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 18px;
+    line-height: 1.5;
+}
+
+.auth-alert.danger {
+    background-color: rgba(229, 57, 53, 0.12);
+    border: 1px solid rgba(229, 57, 53, 0.3);
+    color: #ef5350;
+}
+
+.auth-alert.warning {
+    background-color: rgba(255, 167, 38, 0.12);
+    border: 1px solid rgba(255, 167, 38, 0.3);
+    color: #ffa726;
+}
+
+.auth-alert.success {
+    background-color: rgba(76, 175, 80, 0.12);
+    border: 1px solid rgba(76, 175, 80, 0.3);
+    color: #66bb6a;
+}
+
+.pending-card {
+    text-align: center;
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pending-icon-box {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: rgba(255, 167, 38, 0.15);
+    border: 2px solid #ffa726;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #ffa726;
+    margin-bottom: 16px;
+}
+
+.pending-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.pending-desc {
+    font-size: 13px;
+    color: var(--color-text-muted);
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.pending-user-info {
+    background: var(--bg-dark);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    width: 100%;
+    font-size: 13px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.hidden {
+    display: none !important;
+}

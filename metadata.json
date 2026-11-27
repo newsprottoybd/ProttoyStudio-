@@ -1,0 +1,6 @@
+{
+  "name": "Prottoy Studio",
+  "description": "Professional News Management and Publishing Platform with Cloudflare D1 and R2 Storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,129 @@
+[
+  {
+    "id": "poll_1792774642789",
+    "question": "জাতীয় বাজেট ২০২৬ নিয়ে আপনার মতামত কী? [টেস্ট পোল 1792774642787]",
+    "options": [
+      {
+        "id": "opt_1792774642789_0",
+        "text": "অত্যন্ত প্রশংসনীয়",
+        "votes": 1
+      },
+      {
+        "id": "opt_1792774642789_1",
+        "text": "সন্তোষজনক",
+        "votes": 0
+      },
+      {
+        "id": "opt_1792774642789_2",
+        "text": "আরও উন্নয়ন প্রয়োজন",
+        "votes": 0
+      },
+      {
+        "id": "opt_1792774642789_3",
+        "text": "মন্তব্য নেই",
+        "votes": 0
+      }
+    ],
+    "status": "closed",
+    "createdAt": "2026-10-23T16:57:22.789Z",
+    "updatedAt": "2026-10-23T16:57:22.798Z",
+    "creatorName": "Prottoy Studio Admin",
+    "creatorEmail": "bongoeye@gmail.com",
+    "creatorRole": "admin",
+    "totalVotes": 1,
+    "voters": [
+      "voter_tester_001"
+    ],
+    "privacy": "public"
+  },
+  {
+    "id": "poll_1792769616429",
+    "question": "আপনার প্রিয় দল কোনটি?",
+    "options": [
+      {
+        "id": "opt_1792769616429_0",
+        "text": "দল ক",
+        "votes": 0
+      },
+      {
+        "id": "opt_1792769616429_1",
+        "text": "দল খ",
+        "votes": 0
+      }
+    ],
+    "status": "active",
+    "createdAt": "2026-10-23T15:33:36.429Z",
+    "updatedAt": "2026-10-23T15:33:36.429Z",
+    "creatorName": "Prottoy Studio Admin",
+    "creatorEmail": "bongoeye@gmail.com",
+    "creatorRole": "admin",
+    "totalVotes": 0,
+    "voters": [],
+    "privacy": "public"
+  },
+  {
+    "id": "poll_1792426000001",
+    "question": "আপনার মতে চলতি বছর দেশের অর্থনীতির সামগ্রিক গতিপথ কেমন থাকবে?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "খুব ভালো ও স্থিতিশীল",
+        "votes": 42
+      },
+      {
+        "id": "opt_2",
+        "text": "সন্তোষজনক",
+        "votes": 68
+      },
+      {
+        "id": "opt_3",
+        "text": "মন্দা বা সংকটময়",
+        "votes": 19
+      },
+      {
+        "id": "opt_4",
+        "text": "মন্তব্য নেই",
+        "votes": 7
+      }
+    ],
+    "status": "active",
+    "totalVotes": 136,
+    "creatorName": "Prottoy Studio Admin",
+    "creatorEmail": "bongoeye@gmail.com",
+    "creatorRole": "admin",
+    "privacy": "public",
+    "voters": [],
+    "createdAt": "2026-10-22T08:00:00.000Z",
+    "updatedAt": "2026-10-22T08:00:00.000Z"
+  },
+  {
+    "id": "poll_1792426000002",
+    "question": "মাদকবিরোধী বিশেষ অভিযানে আইন-শৃঙ্খলা বাহিনীর ভূমিকা কতটা কার্যকর?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "অত্যন্ত কার্যকর",
+        "votes": 85
+      },
+      {
+        "id": "opt_2",
+        "text": "আরও স্বচ্ছতা প্রয়োজন",
+        "votes": 44
+      },
+      {
+        "id": "opt_3",
+        "text": "কার্যকর নয়",
+        "votes": 12
+      }
+    ],
+    "status": "active",
+    "totalVotes": 141,
+    "creatorName": "Prottoy Studio Admin",
+    "creatorEmail": "bongoeye@gmail.com",
+    "creatorRole": "admin",
+    "privacy": "public",
+    "voters": [],
+    "createdAt": "2026-10-21T14:30:00.000Z",
+    "updatedAt": "2026-10-21T14:30:00.000Z"
+  }
+]

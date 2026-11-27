@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+@import "./styles/style.css";
+@import "./styles/home.css";
+@import "./styles/auth.css";
+@import "./styles/poll.css";
+@import "./styles/file-upload.css";
+@import "./styles/latex.css";
+@import "./styles/list-formatting.css";
+@import "./styles/text-formatting.css";
+
+/* Universal Icon and Font Styling */
+body, input, textarea, select, button {
+  font-family: 'Hind Siliguri', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+}
+
+i.fa, i.fas, i.fa-solid, i.far, i.fa-regular, i.fab, i.fa-brands {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  vertical-align: middle !important;
+  line-height: 1 !important;
+  font-style: normal !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+/* Reset html and body to ensure natural full-viewport flow without accidental flex centering or hidden overflow */
+html, body {
+  width: 100% !important;
+  min-height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background-color: #0e1621 !important;
+  color: #ffffff !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  display: block !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100% !important;
+  min-height: 100vh !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  position: relative !important;
+}
+
+/* Home Layout Containers */
+.home-container {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 100vh !important;
+  display: flex !important;
+  flex-direction: column !important;
+  background-color: #17212b !important;
+  position: relative !important;
+  box-sizing: border-box !important;
+}
+
+/* Responsive Base Adjustments */
+@media (min-width: 900px) {
+  .news-list-container {
+    padding: 12px 32px 48px;
+  }
+}
+
+/* Animations */
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translate(-50%, 10px); }
+  100% { opacity: 1; transform: translate(-50%, 0); }
+}

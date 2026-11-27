@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/auth/
+Disallow: /api/admin/
+
+Sitemap: https://www.theprottoy.com/sitemap.xml

@@ -1,0 +1,67 @@
+#text-format-menu {
+    position: absolute;
+    bottom: calc(var(--tab-bar-height, 52px) + 60px);
+    left: 15px;
+    width: 190px;
+    background-color: #242f3d;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+    padding: 8px 0;
+    z-index: 120;
+    border: 1px solid #1a2533;
+}
+
+@media (min-width: 900px) {
+    #text-format-menu {
+        bottom: 65px;
+        left: 28px;
+    }
+}
+
+body.keyboard-open #text-format-menu {
+    bottom: 60px;
+}
+
+.popup-menu .menu-item {
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.popup-menu .menu-item:hover {
+    background-color: #1d2733;
+}
+
+.popup-menu .menu-item i {
+    color: #8ab4f8;
+    width: 18px;
+    text-align: center;
+}
+
+.editor-content blockquote {
+    border-left: 3px solid #64b5f6;
+    padding-left: 12px;
+    margin: 10px 0;
+    color: #b0bec5;
+    font-style: italic;
+}
+
+.editor-content pre {
+    background: #0e1621;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-family: monospace;
+    font-size: 14px;
+    margin: 8px 0;
+    overflow-x: auto;
+}
+
+.editor-content small {
+    color: #7f91a4;
+    font-size: 12px;
+}
